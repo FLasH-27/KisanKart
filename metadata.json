@@ -1,0 +1,5 @@
+{
+  "name": "KisanKart",
+  "description": "Hyperlocal Farmer to Consumer Marketplace connecting fresh produce directly to your doorstep.",
+  "requestFramePermissions": ["geolocation"]
+}
